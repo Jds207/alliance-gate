@@ -13,7 +13,10 @@
     "authorise-storage-unit-extension": "tsx ts-scripts/smart_gate_extension/authorise-storage-unit-extension.ts",
     "issue-tribe-jump-permit": "tsx ts-scripts/smart_gate_extension/issue-tribe-jump-permit.ts",
     "jump-with-permit": "tsx ts-scripts/smart_gate_extension/jump-with-permit.ts",
-    "collect-corpse-bounty": "tsx ts-scripts/smart_gate_extension/collect-corpse-bounty.ts"
+    "collect-corpse-bounty": "tsx ts-scripts/smart_gate_extension/collect-corpse-bounty.ts",
+    "configure-alliance": "tsx ts-scripts/smart_gate_extension/configure-alliance.ts",
+    "issue-alliance-jump-permit": "tsx ts-scripts/smart_gate_extension/issue-alliance-jump-permit.ts",
+    "manage-alliance": "tsx ts-scripts/smart_gate_extension/manage-alliance.ts"
   },
   "dependencies": {
     "@mysten/sui": "^2.0.0",
